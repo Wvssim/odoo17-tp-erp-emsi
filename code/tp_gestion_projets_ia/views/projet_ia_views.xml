@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_tp_projet_form_ia" model="ir.ui.view">
+        <field name="name">tp.projet.form.ia</field>
+        <field name="model">tp.projet</field>
+        <field name="inherit_id"
+               ref="tp_gestion_projets.view_tp_projet_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form/sheet" position="inside">
+                <group string="Analyse intelligente">
+                    <button name="action_analyser_ia"
+                            type="object"
+                            string="Analyser avec l'IA"
+                            class="btn-primary"/>
+                    <field name="ia_analyse" readonly="1"/>
+                    <field name="ia_date_analyse" readonly="1"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>
