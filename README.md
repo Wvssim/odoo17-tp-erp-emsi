@@ -1,22 +1,37 @@
 # TP / TD Odoo 17 — Module ERP (EMSI Casablanca)
 
 Travaux pratiques du module **ERP sous Odoo 17** (Pr. Mohammed AIT DAOUD) :
-cycle de vente ATLAS Distribution, création d'un module Odoo CRUD, puis
-intégration d'une analyse IA. Ce dépôt réunit les sujets, les comptes rendus
-PDF et tout le code exécuté/testé.
+installation Docker, préparation de la société ATLAS Distribution, cycle
+achat/réception, cycle de vente, création d'un module Odoo CRUD, puis
+intégration d'une analyse IA. Ce dépôt réunit l'ensemble des sujets, les
+comptes rendus PDF et tout le code exécuté/testé, du LAB Installation au
+LAB 6.
 
 ## Contenu du dépôt
 
 ```
 rapports-pdf/   Sujets des LAB (xxx_sujet.pdf) + comptes rendus rédigés (xxx_Compte_rendu.pdf)
+                - LAB Installation Odoo Docker (déploiement Docker Compose, Odoo 17 + Postgres 16)
+                - LAB 2 (société ATLAS, partenaires, catalogue produits, stock initial)
+                - LAB 3 (achat/réception fournisseur, entrée de stock)
+                - LAB 4 (cycle de vente, devis -> commande -> livraison)
+                - LAB 5 (module Odoo CRUD tp_gestion_projets)
+                - LAB 6 (intégration IA tp_gestion_projets_ia)
 code/
   tp_gestion_projets/       Module Odoo du LAB 5 (modèle tp.projet, vues, sécurité)
   tp_gestion_projets_ia/    Module Odoo du LAB 6 (hérite de tp.projet, bouton IA)
   lab4_scenario/            Script XML-RPC du cycle de vente ATLAS (LAB 4)
   lab5_lab6_tests/          Scripts de vérification (CRUD LAB 5, scénarios d'erreur IA LAB 6)
   pdf_builder/              Scripts ReportLab ayant généré les comptes rendus PDF
-screenshots/    Captures d'écran réelles (Odoo 17, instance de test) par LAB
+screenshots/    Captures d'écran réelles (Odoo 17) par LAB
 ```
+
+Les LAB Installation, 2 et 3 ont été réalisés et documentés en amont
+(compte rendu déjà rédigé) ; les LAB 4, 5 et 6 ont été vérifiés et
+documentés dans le cadre de ce dépôt. La commande S00001 du LAB 4 est
+confirmée et livrée sur l'instance réelle `atlas_td`, avec un stock final
+cohérent avec la réception du LAB 3 (15/30/48 après vente de 5/10/12 sur
+une réception de 20/40/60).
 
 ## LAB 4 — Gérer un cycle de vente (ATLAS Distribution)
 
